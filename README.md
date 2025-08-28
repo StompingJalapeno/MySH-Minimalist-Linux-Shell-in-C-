@@ -51,4 +51,4 @@ mysh> exit
 
 
 ## Notes
-This project is intended for learning and interview demonstration. Read the code in `src/` to see how pipes and redirections are implemented using low-level POSIX APIs.
+Read the code in `src/` to see how pipes and redirections are implemented using low-level POSIX APIs.
